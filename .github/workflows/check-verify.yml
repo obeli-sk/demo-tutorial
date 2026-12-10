@@ -48,4 +48,4 @@ jobs:
 
       - name: End-to-end test
         run: |
-          nix develop --command just e2e
+          nix develop --command just test-e2e

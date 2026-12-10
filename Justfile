@@ -4,7 +4,7 @@ serve:
 verify:
 	obelisk server verify --skip-db --server-config server.toml --app-config app.toml --deployment deployment.toml
 
-e2e:
+test-e2e:
 	./scripts/e2e.sh
 
 # Rust-based example (requires Rust toolchain)
