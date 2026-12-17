@@ -23,7 +23,7 @@ obelisk server run --dev --app-config app.toml --deployment deployment.toml
 The resource-creating endpoint uses `internal`. Local `--dev` permits access
 without credentials; keep the listener on localhost. Hosted instances require
 platform sign-in at `https://internal--<app>.<domain>` and leave `external`
-closed. Choose an app name of at most 20 characters before deploying to Obelisk Cloud.
+closed. Obelisk Cloud requires a unique app name of 4 to 40 characters.
 
 Trigger the saga with your actual organization slug and a globally unique app name. The `personal`
 alias is unsuitable here because Fly returns the real slug on the idempotency check after a retry.
